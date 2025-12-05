@@ -172,11 +172,11 @@ This project is created for educational purposes.
 
 ## 👨‍💻 Author
 
-[Your Name]
+ABHISHEK KUMAR MISHRA
 
 ## 🙏 Acknowledgments
 
-- Dataset source: [Add your dataset source]
+- Dataset source: https://figshare.com/articles/dataset/Crop_Recommendation_dataset/26308696?file=47707906
 - Inspiration: Agricultural technology and precision farming
 
 ---
